@@ -1,0 +1,25 @@
+# Gradle & Android Build Outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+.gradle/
+build/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# IDE & OS temporary files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# Signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+.env
+key.properties

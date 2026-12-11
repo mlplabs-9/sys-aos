@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core App Strings -->
+    <string name="app_name">Sys AOS</string>
+    <string name="home_subtitle">Direct access to built-in Android system tools. Tap to open, or pin any tool to your Home screen.</string>
+    <string name="home_section_tools">System tools</string>
+    <string name="home_info_note">Zero permissions required. Pinned shortcuts open directly without launching Sys AOS.</string>
+    <string name="footer_version_format">%1$s • v%2$s</string>
+    <string name="cd_pin_shortcut">Pin to Home screen</string>
+    <string name="pin_unsupported">Home screen shortcut pinning is not supported by this launcher.</string>
+    <string name="pin_failed">Could not request Home screen shortcut.</string>
+
+    <!-- Shared Fallback Screen Strings (Option B) -->
+    <string name="fallback_group_options">Available options</string>
+    <string name="fallback_retry_title">Retry direct launch</string>
+    <string name="fallback_info_title">Why you see this screen</string>
+    <string name="fallback_info_sub">Some device makers block direct shortcuts to hidden system screens.</string>
+    <string name="fallback_btn_retry">Try again</string>
+    <string name="fallback_retry_failed">This system screen could not be opened directly on this device.</string>
+    <string name="fallback_settings_open_error">Could not open device settings.</string>
+
+    <!-- Tool: Notification History -->
+    <string name="tool_notif_history_title">Notification History</string>
+    <string name="tool_notif_history_short">Notif. History</string>
+    <string name="tool_notif_history_sub">View recently dismissed notifications</string>
+    <string name="tool_notif_history_fb_headline">Notification History unavailable</string>
+    <string name="tool_notif_history_fb_lead">Your device software has restricted direct launch of Android\'s built-in Notification History screen.</string>
+    <string name="tool_notif_history_fb_settings_title">Notification settings</string>
+    <string name="tool_notif_history_fb_settings_sub">Open Settings → Notifications to check history options</string>
+    <string name="tool_notif_history_fb_retry_sub">Try system NotificationHistoryActivity again</string>
+    <string name="tool_notif_history_fb_btn_settings">Open Notifications</string>
+</resources>
